@@ -1,0 +1,37 @@
+reconstructing frhigh0
+reconstructing leafnew960
+reconstructing frlow0
+frlow0 raw upper, units 1e-9 244641565
+frhigh0 raw upper, units 1e-9 244559453
+middle layer frhigh0 (801, 801) True
+reconstructing frhigh1
+reconstructing frlow1
+frlow1 raw upper, units 1e-9 244559453
+frhigh1 raw upper, units 1e-9 244057141
+middle layer frhigh1 (801, 801) True
+reconstructing frhigh2
+reconstructing frlow2
+frlow2 raw upper, units 1e-9 244057141
+frhigh2 raw upper, units 1e-9 243900542
+middle layer frhigh2 (1001, 1001) True
+reconstructing glhigh0
+reconstructing expanded1536
+reconstructing glsmall0
+glsmall0 raw upper, units 1e-9 243900542
+glhigh0 raw upper, units 1e-9 243813997
+middle layer glhigh0 (801, 801) True
+reconstructing glhigh1
+reconstructing glsmall1
+glsmall1 raw upper, units 1e-9 243813997
+glhigh1 raw upper, units 1e-9 243762441
+middle layer glhigh1 (801, 801) True
+reconstructing glhigh2
+reconstructing glsmall2
+glsmall2 raw upper, units 1e-9 243762441
+glhigh2 raw upper, units 1e-9 243629121
+middle layer glhigh2 (1101, 1101) True
+reconstructing glhigh3
+reconstructing glsmall3
+glsmall3 raw upper, units 1e-9 243629121
+glhigh3 raw upper, units 1e-9 243629121
+middle layer glhigh3 (801, 801) True

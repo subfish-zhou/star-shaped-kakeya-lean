@@ -39,6 +39,12 @@ with the user's explicit authorization. Included materials retain their original
 provenance and applicable rights; their inclusion does not assign new licenses to
 third-party works or documents.
 
+## Further research on the area infimum / 面积下确界的后续研究
+
+The research notes report computational bounds of **0.146690 ≤ A<sub>*</sub> ≤ 0.243160980** for the unrestricted static problem. The sharp value remains open. The repository’s Lean theorem proves the lower bound 1/10. The new bounds rely on mathematical arguments and computational certificates. The single-table upper bound of 0.243914327 was replayed from raw inputs. The packaged verifier for the finest upper bound still awaits a full clean replay.
+
+[研究结果（中文）](research/static-area-bounds/结果.md) · [核心证明](research/static-area-bounds/核心证明.md) · [证书、数据与复核说明](research/static-area-bounds/README.md)
+
 ## Public theorem
 
 ```lean
