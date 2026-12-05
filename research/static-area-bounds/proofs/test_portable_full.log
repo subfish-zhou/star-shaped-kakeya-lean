@@ -1,0 +1,39 @@
+reconstructing bellB
+iteration 1 global upper e-9 258484768 state0 82 gain e-9 167721751 used 69
+iteration 2 global upper e-9 249537687 state0 88 gain e-9 2937355 used 11
+iteration 3 global upper e-9 246286007 state0 86 gain e-9 1044950 used 9
+iteration 4 global upper e-9 246072134 state0 86 gain e-9 68078 used 9
+iteration 5 global upper e-9 246072055 state0 86 gain e-9 26 used 9
+iteration 6 global upper e-9 246072055 state0 -1 gain e-9 0 used 1
+legacy prices bellB (241, 241) 78327161 78327161 True
+reconstructing dilutep240
+legacy prices dilutep240 (241, 241) 78312103 78312103 True
+reconstructing gateA
+guard iteration 1 upper e-9 246024749 gain 959757 choice -
+guard iteration 2 upper e-9 246024749 gain 388560 choice -
+guard iteration 3 upper e-9 246024749 gain 180243 choice -
+guard iteration 4 upper e-9 246024749 gain 86929 choice -
+guard iteration 5 upper e-9 246024749 gain 42959 choice -
+guard iteration 6 upper e-9 246024749 gain 21596 choice -
+guard iteration 7 upper e-9 246024749 gain 10997 choice -
+guard iteration 8 upper e-9 246024749 gain 5657 choice -
+guard iteration 9 upper e-9 246024749 gain 2933 choice -
+guard iteration 10 upper e-9 246024749 gain 1532 choice -
+guard iteration 11 upper e-9 246024749 gain 804 choice -
+guard iteration 12 upper e-9 246024749 gain 425 choice -
+guard iteration 13 upper e-9 246024749 gain 225 choice -
+guard iteration 14 upper e-9 246024749 gain 120 choice -
+guard iteration 15 upper e-9 246024749 gain 64 choice -
+guard iteration 16 upper e-9 246024749 gain 34 choice -
+guard iteration 17 upper e-9 246024749 gain 19 choice -
+guard iteration 18 upper e-9 246024749 gain 10 choice -
+guard iteration 19 upper e-9 246024749 gain 6 choice -
+guard iteration 20 upper e-9 246024749 gain 3 choice -
+legacy prices gateA (241, 241) 78312103 78312103 True
+reconstructing policy160
+policy160 raw upper, units 1e-9 245842788
+legacy prices policy160 (161, 161) 78254183 78254183 True
+reconstructing polish640
+reconstructing particle640
+polish640 raw upper, units 1e-9 244641565
+legacy prices polish640 (641, 641) 77871822 77871822 True
